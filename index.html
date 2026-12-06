@@ -221,7 +221,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
     var cfg = { type: "file", video: { contentType: src.type, width: src.w || 1920, height: src.h || 1080,
       bitrate: Math.round((src.kbps || 5000) * 1000), framerate: src.fps || 30 } };
     return navigator.mediaCapabilities.decodingInfo(cfg).then(function (r) {
-      var hi = (src.w || 0) * (src.h || 0) > HI_RES, needPE = hi && family(src.type) !== "h264";
+      var hi = (src.w || 0) * (src.h || 0) > HI_RES, needPE = family(src.type) !== "h264";
       var flags = (r.supported ? "supported" : "unsupported") + (r.smooth ? " smooth" : "") + (r.powerEfficient ? " powerEfficient" : "");
       if (r.supported && r.smooth && (!needPE || r.powerEfficient)) return { tier: 0, why: flags };
       if (r.supported && r.smooth) return { tier: 1, why: flags };
