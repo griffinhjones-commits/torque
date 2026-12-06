@@ -106,7 +106,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
 
 <header class="stage" style="--poster: url('film/poster.jpg')">
   <figure class="film">
-    <video data-always="1" data-sources="[{&quot;type&quot;: &quot;video/mp4; codecs=\&quot;av01.0.09M.08\&quot;&quot;, &quot;w&quot;: 1080, &quot;h&quot;: 1920, &quot;fps&quot;: 60, &quot;kbps&quot;: 2733, &quot;src&quot;: &quot;film/torque_film_v6_5c.av1.mp4&quot;}, {&quot;type&quot;: &quot;video/mp4; codecs=\&quot;avc1.640032\&quot;&quot;, &quot;w&quot;: 1080, &quot;h&quot;: 1920, &quot;fps&quot;: 60, &quot;kbps&quot;: 2799, &quot;src&quot;: &quot;film/torque_film_v6_5c.h264.mp4&quot;}]" data-w="1080" data-h="1920" poster="film/poster.jpg" muted loop playsinline preload="none" aria-label="Torque film: the machines build themselves, then the factory train runs its loop"></video>
+    <video id="main-film" data-always="1" data-sources="[{&quot;type&quot;: &quot;video/mp4; codecs=\&quot;av01.0.09M.08\&quot;&quot;, &quot;w&quot;: 1080, &quot;h&quot;: 1920, &quot;fps&quot;: 60, &quot;kbps&quot;: 2733, &quot;src&quot;: &quot;film/torque_film_v6_5c.av1.mp4&quot;}, {&quot;type&quot;: &quot;video/mp4; codecs=\&quot;avc1.640032\&quot;&quot;, &quot;w&quot;: 1080, &quot;h&quot;: 1920, &quot;fps&quot;: 60, &quot;kbps&quot;: 2799, &quot;src&quot;: &quot;film/torque_film_v6_5c.h264.mp4&quot;}]" data-w="1080" data-h="1920" poster="film/poster.jpg" muted loop playsinline preload="none" aria-label="Torque film: the machines build themselves, then the factory train runs its loop"></video>
   </figure>
   <section class="hero" aria-labelledby="name">
     <h1 id="name">Torque</h1>
@@ -118,7 +118,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
       <li>Every texture, model and sound in the pack is <b>our own</b></li>
     </ul>
     <div class="film-note"><p>The film is rendered from the add-on's own block models on a set of Minecraft block textures &copy; Mojang AB. Not in-game footage.</p>
-    <button type="button" class="sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span>Film sound on</span></button></div>
+    <button type="button" class="sound" data-for="main-film" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span>Film sound on</span></button></div>
   </section>
 </header>
 <main class="wrap">
@@ -177,7 +177,10 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
       <h2 id="bagger-title">The Bagger</h2>
       <p>A bucket-wheel excavator built block by block: swing, tilt and hoist, on their own or in pairs, while the wheel spins.</p>
     </div>
-    <video controls playsinline preload="metadata" poster="film/torque_bagger_poster.jpg" src="film/torque_bagger_first_look.mp4" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;background:#000"></video>
+    <figure class="clip">
+      <video id="bagger-film" data-sources="[{&quot;src&quot;: &quot;film/torque_bagger_first_look.mp4&quot;, &quot;type&quot;: &quot;video/mp4; codecs=\&quot;avc1.640020\&quot;&quot;, &quot;w&quot;: 1280, &quot;h&quot;: 720, &quot;fps&quot;: 60, &quot;kbps&quot;: 5942}]" data-w="1280" data-h="720" poster="film/torque_bagger_poster.jpg" muted loop playsinline preload="none" aria-label="The Bagger, a bucket-wheel excavator, swings, tilts and digs"></video>
+    </figure>
+    <button type="button" class="sound" data-for="bagger-film" style="justify-self:start" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span>Sound on</span></button>
   </section>
 
   <footer>
@@ -187,12 +190,12 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   </footer>
 </main>
 <script>
-/* Job:       for every <video data-sources='[...]'> pick the best source this browser can play smoothly (AV1 -> HEVC -> H.264 as listed), load it only near the viewport, play only while on screen
+/* Job:       for every <video data-sources='[...]'> pick the best source this browser can play smoothly (AV1 -> HEVC -> H.264 as listed), load it near the viewport and run it from well before it comes on screen, so every clip is always seen running
  * Takes in:  <video data-sources='[{"src","type","w","h","fps","kbps"}, ...]' poster="..."> in preferred order (inline this file in the page; no other hosts)
  * Gives out: a muted looping inline video in a fixed aspect-ratio box; video.dataset.chosen / chosenWhy record the pick; a "vp:chosen" event; window.VideoPlayer.scan(root) */
 (function () {
   "use strict";
-  var NEAR = "800px 0px", SHOW = 0.2, HI_RES = 1920 * 1080;
+  var NEAR = "1600px 0px", RUN = "700px 0px", HI_RES = 1920 * 1080;
   var reduced = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
   var saveData = !!(navigator.connection && navigator.connection.saveData);
   var still = function () { return reduced.matches || saveData; };
@@ -289,7 +292,7 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   Player.prototype.onVisible = function (on) {
     this.visible = on;
     if (on) { if (!this.userPaused && (this.started || !still())) this.play(); }
-    else if (!this.always && !this.v.paused) this.v.pause();
+    else if (!this.always && this.v.muted && !this.v.paused) this.v.pause();   // far away and silent: rest (many 1440p clips at once would stutter); it goes on from the same spot
   };
 
   var players = [], nearIO, showIO;
@@ -309,8 +312,8 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
       es.forEach(function (e) { if (e.isIntersecting) { e.target.__vp.onNear(); nearIO.unobserve(e.target); } });
     }, { rootMargin: NEAR });
     showIO = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { e.target.__vp.onVisible(e.isIntersecting && e.intersectionRatio >= SHOW); });
-    }, { threshold: [0, SHOW, 0.6] });
+      es.forEach(function (e) { e.target.__vp.onVisible(e.isIntersecting); });
+    }, { rootMargin: RUN });
   }
   document.addEventListener("visibilitychange", function () {
     players.forEach(function (p) { if (document.hidden) { if (!p.v.paused) p.v.pause(); } else if (p.visible) p.onVisible(true); });
@@ -327,17 +330,24 @@ footer a:hover, footer a:focus-visible { text-decoration: underline; }
   else scan();
 })();
 
-/* The film's sound toggle: the page starts every video muted (browsers allow no sound before a click) */
-document.querySelectorAll(".sound").forEach(function (b) {
-  b.addEventListener("click", function () {
-    var v = document.querySelector(".film video");
-    if (!v) return;
-    v.muted = !v.muted;
-    var label = b.querySelector("span"); if (label) label.textContent = v.muted ? "Sound on" : "Sound off";
+/* The sound toggles (film and Bagger): the page starts every video muted (browsers allow no sound before a click); one video has sound at a time */
+(function () {
+  var buttons = document.querySelectorAll(".sound[data-for]");
+  var video = function (b) { return document.getElementById(b.getAttribute("data-for")); };
+  function show(b) {
+    var v = video(b), label = b.querySelector("span");
+    if (label) label.textContent = v.muted ? "Sound on" : "Sound off";
     b.setAttribute("aria-pressed", String(!v.muted));
-    if (v.paused) v.play().catch(function () {});
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var v = video(b), on = v.muted;
+      buttons.forEach(function (o) { if (o !== b && !video(o).muted) { video(o).muted = true; show(o); if (!video(o).__vp.always && !video(o).__vp.visible) video(o).pause(); } });
+      v.muted = !on; show(b);
+      if (v.paused) { if (v.__vp) { v.__vp.userPaused = false; v.__vp.started = true; v.__vp.play(); } else v.play().catch(function () {}); }
+    });
   });
-});
+})();
 </script>
 
 </body>
